@@ -1,4 +1,4 @@
-**This article is written in order to help people get rid of a health problem, especially the ones who are suffering a serious health problem for a long time. **
+This article is written in order to help people get rid of a health problem, especially the ones who are suffering a serious health problem for a long time.
 
 In case you are suffering from a health problem for a long time and have tried each and every single treatment and still not able to find a perfect cure, then there is no need to worry anymore. You would find a solution to your problem in this article. The solution is marijuana, which many people know with the name of medical marijuana (MMJ) or cannabis. 
 
